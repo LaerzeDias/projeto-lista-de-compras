@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Numans&display=swap');
+
+:root {
+
+    --fonte-titulo: 'Krona One', sans-serif;
+    --fonte-texto: 'Numans', sans-serif;
+    --cor-cinza: #F9F9F9;
+    --cor-campo-pesquisa-focus: #e9e2c5;
+    --cor-ocre: #C2373F;
+    --cor-coral: #F55B64;
+    --cor-marinho: #131730;
+    --cor-marinho-claro: #505ba1;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    line-height: 1.25rem;
+    font-weight: 400;
+}
+
+body {
+    background: linear-gradient(to bottom, #C2373F, #D3D3D3);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}

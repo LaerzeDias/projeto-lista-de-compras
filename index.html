@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/compras.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.svg">
+    <script src="./scripts/script.js" defer></script>
+    <title>Lista de Compras</title>
+</head>
+
+<body>
+    <main class="principal">
+        <div class="principal__conteiner">
+            <h1 class="principal__titulo titulo">Minha lista de compras</h1>
+            <img src="./assets/compras.svg" alt="Sacola de compras com produtos dentro">
+            <form class="formulario" aria-label="formulário de inclusão de itens">
+                <label for="item-input" class="visually-hidden">Item para adicionar</label>
+                <input 
+                    type="text" 
+                    id="item-input" 
+                    class="formulario__input" 
+                    placeholder="Digite o item que deseja adicionar"
+                    required
+                >
+                <button type="submit" class="formulario__botao" id="adicionar-botao">
+                    <span>Adicionar</span>
+                </button>
+            </form>
+            <div class="compras">
+                <section class="lista-compras">
+                    <h2 class="lista-compras__titulo titulo">Lista de Compras</h2>
+                    <ul id="lista-de-compras" class="lista-itens"></ul>
+                    <p id="mensagem-lista-vazia" class="lista__mensagem--vazia">
+                        Sua lista está vazia. Adicione itens a ela para não esquecer nada na próxima compra!
+                    </p>
+                </section>
+                <section class="lista-compras lista-compras--realizada">
+                    <h2 class="lista-compras__titulo titulo">Comprado</h2>
+                    <ul id="lista-comprados" class="lista-itens"></ul>
+                </section>
+            </div>
+        </div>
+        <p class="principal__sobre">Desenvolvido por Laerze durante o curso de HTML, CSS e Javascript da Alura. Projeto
+            fictício sem fins comerciais.</p>
+    </main>
+</body>
+
+</html>
